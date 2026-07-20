@@ -13,8 +13,7 @@ export const personalInfo = {
     "CSE Graduate | Passionate about Backend, Databases & AI-Driven Solutions",
   summary:
     "Computer Science and Engineering graduate with a strong foundation in Java, SQL, and web technologies. Experienced as a Java Trainer and Junior Software Engineer Trainee, with practical exposure to email infrastructure technologies and AI-based application development. Driven to build high-performance backend systems, streamline database workflows, and deliver robust full-stack software solutions.",
-  email: "malinichandrasekar7@gmail.com",
-  phone: "+91 6384178185",
+  email: "malinichandrasekar1@gmail.com",
   github: "https://github.com/Malini-C",
   linkedin: "https://www.linkedin.com/in/malini-c-88ba3725b",
   location: "Namakkal, Tamil Nadu, India",

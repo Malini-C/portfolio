@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import {
   Mail,
-  Phone,
   MapPin,
   Send,
   CheckCircle,
@@ -148,25 +147,6 @@ export default function Contact() {
                   </a>
                 </div>
               </div>
-
-              {/* 2. Phone */}
-              <div className="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800/80 shadow-sm">
-                <div className="h-10 w-10 rounded-xl bg-blue-50 dark:bg-blue-950/40 flex items-center justify-center text-blue-600 dark:text-blue-400">
-                  <Phone size={18} />
-                </div>
-                <div>
-                  <span className="block font-mono text-[9px] text-slate-400 dark:text-slate-500 uppercase tracking-wider">
-                    PHONE NUMBER
-                  </span>
-                  <a
-                    href={`tel:${personalInfo.phone}`}
-                    className="font-sans text-sm font-semibold text-slate-800 dark:text-slate-200 hover:text-blue-600 transition-colors"
-                  >
-                    {personalInfo.phone}
-                  </a>
-                </div>
-              </div>
-
               {/* 3. Location */}
               <div className="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800/80 shadow-sm">
                 <div className="h-10 w-10 rounded-xl bg-blue-50 dark:bg-blue-950/40 flex items-center justify-center text-blue-600 dark:text-blue-400">
